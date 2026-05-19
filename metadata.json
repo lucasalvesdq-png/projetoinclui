@@ -1,0 +1,8 @@
+{
+  "name": "Inclui.AI",
+  "description": "Plataforma educacional inclusiva que transforma materiais escolares em versões acessíveis usando IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
